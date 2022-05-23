@@ -13,12 +13,6 @@ En tercer orden, se configuro la red de “Casa inteligente” donde fue necesar
 Para realizar una asignación dinámica con protocolo DHCP, una conexión con la página personalizada y un manejo de los objetos IoT fue necesario enfocarse principalmente en la configuración del Gateway. Primero, al igual que la interfaz f0/1 del router, se le asigno una IP del tipo 11.10.5.0/30 al interfaz de internet y se le añadió un Gateway junto con la IP del DNS server. Luego se configuro la interfaz LAN asignándole una IP de tipo 192.168.23.0/24 y para todos los equipos se les habilito en la sección IoT server la opción de Home Gateway.
 Para finalizar, se realizó un Subneteo para la red WAN con base a la IP 11.10.5.0/24 y se les agrego una interfaz HWIC-2T (puerto serial).
 
-![image](https://user-images.githubusercontent.com/78450717/169737944-0da955b9-2b5a-4f89-a3cc-2f049acdcda4.png)
-
-## Comunicación entre diferentes VLAN’s
-
-![image](https://user-images.githubusercontent.com/78450717/169737989-5a388a51-ad8e-4ec8-a03d-6f7388e58798.png)
-
 Para el router cero se modificó su interfaz de se0/2/0, fa0/1 donde se le dio una IP tipo 11.10.5.0/30 y su interfaz de fa0/0 donde se le dio una IP de tipo 209.175.103.0/27. Para el router uno se modificó su interfaz se0/2/0 utilizando una IP de tipo 11.10.5.0/30 y su interfaz de fa0/0 con una IP de tipo 190.33.0.0/24. A parte de las configuraciones básicas también se le realizo una configuración RIP versión 2 a ambos routers.
 La metodología utilizada durante el desarrollo del proyecto fue ir revisando cada uno de los requerimientos solicitados, ya que con ese fuimos inspeccionando nuestra lista de comprobación para identificar lo que nos faltaba para la correcta implementación. 
 Por otro lado, al ir avanzando por cada uno de estos requisitos íbamos verificando cada paso al enviar paquetes a cada uno de los PC’s con el fin de revisar si llegaban o no y así mimo lo realizamos con diferentes VLANs esto para evidenciar si la configuración de los routers, Rip, truncamiento, servidor estuvieran bien y permitiera dicha comunicación entre distintas VLANs. 
