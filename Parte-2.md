@@ -35,3 +35,29 @@ Finalmente, como se mencionó anteriormente para verificar el funcionamiento de 
 ![image](https://user-images.githubusercontent.com/78450717/169738813-c3f69573-8f7d-4272-834a-c2f3f486a145.png)
 ![image](https://user-images.githubusercontent.com/78450717/169738823-39bf9b36-55ec-4270-bfee-a86c2304333e.png)
 
+## RIP versión 2
+
+![image](https://user-images.githubusercontent.com/78450717/169738857-adbed06e-0315-4561-9adc-456bae5879bb.png)
+
+## HomeGateway
+
+![image](https://user-images.githubusercontent.com/78450717/169738870-e5b1ff39-f499-40e6-89f5-efe31e9d8e01.png)
+![image](https://user-images.githubusercontent.com/78450717/169738878-310f6f66-ea16-4a66-839e-95baec9880d1.png)
+
+## Dispositivos IoT
+
+![image](https://user-images.githubusercontent.com/78450717/169738897-7850d1ab-1756-413c-86d4-982656fffa57.png)
+![image](https://user-images.githubusercontent.com/78450717/169738906-d1e52767-749f-4f4e-8d94-5bc752d11e17.png)
+![image](https://user-images.githubusercontent.com/78450717/169738918-774ad431-5b66-4168-846d-7ab753cb99c7.png)
+![image](https://user-images.githubusercontent.com/78450717/169738926-5ac9f21f-eb11-4af2-bc23-adc5c57a2f18.png)
+
+## Configuración Cloud
+
+![image](https://user-images.githubusercontent.com/78450717/169738949-02ad1b94-6cc1-4ebd-a4cb-3157f43239e3.png)
+![image](https://user-images.githubusercontent.com/78450717/169738960-fa5d0ccb-56d7-48e4-8034-135d4d500608.png)
+
+## Servidores
+
+![image](https://user-images.githubusercontent.com/78450717/169738972-aa7427f1-9fe7-4ee4-a063-4ac4fb86e6c9.png)
+![image](https://user-images.githubusercontent.com/78450717/169738977-587d1f6e-cbd7-433e-bb45-996de56319d9.png)
+
